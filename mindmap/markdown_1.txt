@@ -1,0 +1,57 @@
+# Wells Fargo First Clearing Ecosystem
+
+## Core Identity and Role
+- Legal Entity
+  - Wells Fargo Clearing Services, LLC (WFCS)
+  - Dual-registered Broker-Dealer and Investment Adviser
+- Trade Names
+  - First Clearing (External/Correspondent focus)
+  - Wells Fargo Advisors (Internal/Retail focus)
+- Primary Functions
+  - Clearing and Settlement
+  - Asset Custody and Safekeeping
+  - Execution Services
+  - Recordkeeping
+
+## Service Delivery Models
+- Digital Model
+  - WellsTrade (Self-directed)
+  - Intuitive Investor (Robo-advisory)
+  - Client Solutions Team (Remote advice)
+- Advisor-Led Model
+  - Private Client Group (PCG offices)
+  - Wealth Brokerage Services (In-bank)
+- Team-Led Model
+  - The Private Bank (UHNW focus)
+  - Abbot Downing Legacy
+  - Private Wealth Financial Advisors (PWFA)
+
+## Independent Advisor Group (IAG)
+- FiNet
+  - Independent Contractor (1099) model
+  - Practice ownership with firm support
+- RIA Solutions
+  - Fee-only RIA Custody
+  - TradePMR Partnership (Middle-office support)
+  - Fusion Technology Interface
+
+## Technology Infrastructure
+- SmartStation (Advisor desktop)
+- Advisor Gateway (200+ tools portal)
+- Envision (Planning process)
+- COMS (Digital onboarding)
+- Account 360 (Household visualization)
+
+## Banking and Integrated Solutions
+- Brokerage Cash Services (BCS)
+- Securities-Based Lending (SBL)
+- National Trust Presence
+- Priority Credit Line
+
+## Protections and Compliance
+- Asset Protection
+  - SIPC Member ($500k limit)
+  - Excess SIPC (Lloyd's of London $1B aggregate)
+- Regulatory Framework
+  - FINRA Rule 4311 (Division of Responsibilities)
+  - Anti-Money Laundering (AML) programs

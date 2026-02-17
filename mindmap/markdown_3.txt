@@ -1,0 +1,59 @@
+# Wells Fargo Wealth & Investment Management (WIM)
+
+## Core Entities & Roles
+- Wells Fargo Advisors (WFA)
+  - Broker-Dealer (Trade Name)
+  - Covers WFCS and FiNet
+  - Employs ~12,000 Advisors
+- First Clearing (WFCS)
+  - Enterprise Clearing & Custody
+  - Non-bank Affiliate
+  - Supports Internal & External BDs
+- Wells Fargo Bank, N.A.
+  - Banking Services
+  - Trust & Estate Services
+  - Lending Products
+
+## Distribution Channels
+- Digital / Self-Directed
+  - WellsTrade (Online Brokerage)
+  - Intuitive Investor (Robo-Advisor)
+- Advisor-Led (Employee)
+  - Private Client Group (PCG)
+  - Bank Branch (WBS)
+- Independent Advisor Group (IAG)
+  - FiNet (Independent Contractor)
+  - RIA Solutions (Fee-Only Custody)
+- Team-Led
+  - The Private Bank (HNW/UHNW)
+  - Abbot Downing (Ultra-HNW)
+
+## Products & Services
+- Investments
+  - Stocks, Bonds, ETFs
+  - Mutual Funds
+  - Alternative Investments
+- Planning & Advisory
+  - Retirement Planning (LifeSync)
+  - Estate & Tax Coordination
+  - Managed Accounts (Fee-Based)
+- Specialized Solutions
+  - Business Services (401k/SEP)
+  - Sports & Entertainment Practice
+  - Insurance & Annuities
+- Lending & Cash
+  - Margin Loans
+  - Priority Credit Line
+  - FDIC-Insured Cash Sweeps
+
+## Client Segmentation (Wealth Tiers)
+- Mass Market (<$250K)
+- Affluent ($250K - $2.5M)
+- High Net Worth ($2.5M - $50M)
+- Ultra-HNW (>$50M)
+
+## Regulatory & Standards
+- SEC & FINRA Oversight
+- Regulation Best Interest (Reg BI)
+- SIPC Membership
+- Form CRS Disclosures

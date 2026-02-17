@@ -1,0 +1,62 @@
+# Wells Fargo First Clearing & WIM Ecosystem
+
+## Organizational Structure
+- Wealth & Investment Management (WIM)
+  - Wells Fargo Advisors (WFA)
+  - The Private Bank
+  - Wells Fargo Advisors Financial Network (FiNet)
+- Wells Fargo Clearing Services (WFCS)
+  - Trade Name: Wells Fargo Advisors (Internal)
+  - Trade Name: First Clearing (External)
+
+## Service Delivery Models
+- Digital Model
+  - WellsTrade (Self-Directed)
+  - Intuitive Investor (Robo-Advisor)
+  - Client Solutions Team (Remote Advice)
+- Advisor-Led Model
+  - Private Client Group (PCG)
+  - Wealth Brokerage Services (Bank-Based)
+- Team-Led Model
+  - Private Wealth Financial Advisors (PWFA)
+  - Abbot Downing Legacy (UHNW)
+
+## First Clearing Services
+- Operational Infrastructure
+  - Clearing & Settlement
+  - Custody & Safekeeping
+  - Record Keeping
+  - Account Reporting
+- Integrated Solutions
+  - Banking & Lending (SBL/Mortgages)
+  - National Trust Presence
+  - Envision Planning Process
+
+## Technology Ecosystem
+- SmartStation (Advisor Desktop)
+- Advisor Gateway (200+ Tools)
+- Account 360 (Household Data)
+- COMS (Digital Onboarding)
+- Fusion (TradePMR Interface)
+
+## Division of Responsibilities
+- Introducing Firm Duties
+  - Account Approval
+  - Investment Suitability
+  - Order Acceptance
+  - Activity Supervision
+- First Clearing Duties
+  - Trade Execution
+  - Asset Custody
+  - Credit Extension (Margin)
+  - Tax Reporting
+
+## Independent Channels (IAG)
+- FiNet (1099 Independent Contractors)
+- RIA Solutions (Fee-Only RIAs)
+- TradePMR Partnership (Middle-Office Support)
+
+## Asset Protection
+- SIPC Coverage ($500k limit)
+- Lloyd's of London (Excess SIPC)
+- FDIC Insurance (Sweep Program)
